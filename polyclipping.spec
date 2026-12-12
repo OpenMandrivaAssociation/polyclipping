@@ -4,7 +4,7 @@
 # API monitoring
 # http://upstream-tracker.org/versions/clipper.html
 
-%define major   19
+%define major   22
 %define libname %mklibname %{name} %{major}
 %define devname %mklibname %{name} -d
 
@@ -58,7 +58,6 @@ that use %{name}.
 
 %prep
 %setup -qc
-%autopatch -p1
 
 # Delete binaries
 find . \( -name "*.exe" -o -name "*.dll" \) -delete
