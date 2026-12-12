@@ -18,6 +18,7 @@ URL:            https://sourceforge.net/projects/polyclipping/
 Source0:        http://downloads.sourceforge.net/%{name}/clipper_ver%{version}.zip
 BuildRequires:  cmake
 BuildRequires:  dos2unix
+BuildRequires:  make
 
 %description
 This library primarily performs the boolean clipping operations -
